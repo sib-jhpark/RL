@@ -19,6 +19,8 @@ The `plot` folder contains all plots.
 ### '.log'
 The output of training.
 
+## License
 
+Original project materials are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party materials retain their own terms.
 
-
+The PyTorch tutorial code in `dqn.py` is excluded from this grant.
